@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:'poppins' ,sans-serif;
+}
+.head{
+    background-color: black;
+    width: 200px;
+    height: 100vh;
+}
+.logo{
+    width: 44px;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+h1{
+    color: white;
+    margin-top: -45px;
+    margin-left: 75px;
+}
+.para {
+    margin-top:40px;
+    margin-left: 25px;
+    color: white;
+}
+.search, .play, .songs, .lib{
+    color: white;
+    margin-top: 40px;
+    margin-left: 25px;
+}
+nav ul{
+    float: right;
+    margin-right: 180px;
+}
+nav ul li {
+    margin: 20px;
+    display: inline-block;
+}
+nav ul li a {
+    text-decoration: none;
+    color: white;
+} 
+.buttons{
+    margin-right: -36%;
+    float: right;
+    margin-top: 15px; 
+    
+}
+.login{
+    margin-left: 20px;
+    background-color: white;
+    border: 2px solid white;
+    border-radius: 10px;
+    padding: 5px;
+    cursor: pointer;
+}
+.container{
+    background-color: rgb(35, 32, 32);
+    height: 10vh;
+    margin-top: -47.35%;
+}
+.Signup{
+    background: none;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.main{
+    margin-left: 200px;
+    height: 90.5vh;
+    background-color: rgb(24,23,23);
+}
+h2{
+    padding-top: 50px;
+    padding-left: 50px;
+    font-size: 30px;
+    color: white ;
+}
+.background{
+    width: 250px;
+    height: 50vh;
+    margin-left: 50px;
+    margin-top: 20px;
+}
+.first, .second, .third{
+    color: white;
+}
+.first{
+    margin-left: 50px;
+    font-size: 20px;
+    margin-top: 5px;
+}
+.second{
+    margin-left: 25%;
+    margin-top: -20px;
+    font-size: 20px;
+}
+.third{
+    margin-left: 45%;
+    margin-top: -20px;
+    font-size: 20px;
+}
